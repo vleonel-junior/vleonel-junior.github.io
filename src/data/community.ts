@@ -15,6 +15,19 @@ export interface CommunityItem {
 
 export const communityData: CommunityItem[] = [
     {
+        title: { en: "Quantum Africa member", fr: "Membre de Quantum Africa" },
+        organization: {
+            en: "Quantum Africa · Pan-African Quantum Network",
+            fr: "Quantum Africa · Réseau panafricain des technologies quantiques",
+        },
+        period: { en: "Dec 2026", fr: "Déc. 2026" },
+        description: {
+            en: "Member of Quantum Africa, a pan-African non-profit network uniting quantum researchers, enthusiasts, and builders to expand research, education, and collaborations shaping Africa's quantum ecosystem.",
+            fr: "Membre de Quantum Africa, le réseau panafricain à but non lucratif qui réunit chercheurs, passionnés et acteurs de l'écosystème pour développer la recherche, l'éducation et les collaborations autour des technologies quantiques en Afrique.",
+        },
+        banner: "/images/community/quantum-africa.png",
+    },
+    {
         title: "Deep Learning IndabaX Bénin 2026",
         organization: {
             en: "IndabaX Benin Republic · In-person participant",

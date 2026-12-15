@@ -63,11 +63,13 @@ export function getRoutePath(url: URL): string {
 // French labels for generic skill tags. Tool and product names (Python,
 // XGBoost, NLP...) are the same in both languages and are left out.
 const tagsFr: Record<string, string> = {
+    "AI Agents": "Agents IA",
     "Automation": "Automatisation",
     "Data Analysis": "Analyse de données",
     "Data Conception": "Conception de données",
     "First-order logic": "Logique du premier ordre",
     "Fraud Detection": "Détection de fraude",
+    "Geospatial Data": "Données géospatiales",
     "Linear Programming": "Programmation linéaire",
     "Mathematics": "Mathématiques",
     "Neuro-symbolic AI": "IA neuro-symbolique",

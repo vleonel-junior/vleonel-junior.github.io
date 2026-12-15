@@ -46,25 +46,35 @@ const base = import.meta.env.BASE_URL;
 ---
 
 <Layout title={t("site.title")} description={t("site.description")} lang={lang}>
-	<div class="mx-auto w-full max-w-3xl px-4 sm:px-6">
+	<div class="mx-auto w-full max-w-[930px] px-4 sm:px-6">
 		<!-- Hero -->
-		<section id="about" class="scroll-mt-20 pb-16 pt-16 sm:pt-24">
-			<img
-				src={`${base}images/me_cropped.png`}
-				alt="Léonel Vodounou"
-				width="72"
-				height="72"
-				class="mb-6 h-18 w-18 rounded-full border border-border object-cover object-[center_35%]"
-			/>
-			<h1 class="text-3xl font-semibold tracking-tight text-fg sm:text-4xl">
-				Léonel Vodounou
-			</h1>
-			<p class="mt-2 text-base text-fg-muted">
-				{t("hero.kicker")} · {t("home.location")}
-			</p>
-			<p class="mt-6 max-w-2xl text-lg leading-relaxed text-fg-muted">
-				{t("hero.tagline")}
-			</p>
+		<section id="about" class="scroll-mt-20 pb-16 pt-12 sm:pt-16">
+			<header class="mb-6">
+				<h1 class="text-[2.15rem] sm:text-[2.5rem] font-normal leading-[1.2] tracking-tight text-fg">
+					Léonel <span class="font-semibold">Vodounou</span>
+				</h1>
+				<p class="mt-2 text-base font-light leading-normal text-fg-muted">
+					{t("hero.kicker")} · {t("home.location")}
+				</p>
+			</header>
+
+			<div class="after:clear-both after:block after:content-['']">
+				<figure class="mb-6 w-44 sm:float-right sm:mb-4 sm:ml-8 sm:w-56">
+					<img
+						src={`${base}images/me_cropped.png`}
+						alt="Léonel Vodounou"
+						width="224"
+						height="224"
+						class="w-full rounded-md border border-border bg-white object-cover object-[center_35%] shadow-sm"
+					/>
+				</figure>
+
+				<div class="space-y-4 text-base font-light leading-normal text-fg">
+					<p set:html={t("home.bio.1")} />
+					<p set:html={t("home.bio.2")} />
+					<p set:html={t("home.bio.3")} />
+				</div>
+			</div>
 
 			<div class="mt-8 flex flex-wrap gap-3">
 				<a href={`${base}cv_leonel_vodounou.pdf`} target="_blank" class="btn-primary">
@@ -74,12 +84,6 @@ const base = import.meta.env.BASE_URL;
 				<a href="https://github.com/vleonel-junior" target="_blank" rel="noopener" class="btn-secondary">
 					GitHub
 				</a>
-			</div>
-
-			<div class="mt-12 space-y-4 text-[1.0625rem] leading-relaxed text-fg-muted [&_strong]:font-medium [&_strong]:text-fg">
-				<p set:html={t("home.bio.1")} />
-				<p set:html={t("home.bio.2")} />
-				<p set:html={t("home.bio.3")} />
 			</div>
 		</section>
 

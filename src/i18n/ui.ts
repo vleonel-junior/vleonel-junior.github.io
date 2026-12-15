@@ -19,13 +19,12 @@ export const ui = {
         "nav.resume": "Resume",
         "nav.projects": "Projects",
         "nav.blog": "Blog",
+        "nav.fun": "Fun",
         "nav.menu": "Menu",
         "nav.theme": "Toggle theme",
         "nav.language": "Language",
 
         "hero.kicker": "Mathematical Engineer · Aspiring AI Researcher",
-        "hero.tagline":
-            "Statistics, stochastic modeling and machine learning, from the math on paper to models that run. Currently rebuilding an LLM from scratch and writing about it.",
         "hero.cv": "Download CV",
         "hero.notes": "Read my notes",
 
@@ -33,11 +32,11 @@ export const ui = {
         "home.location": "Cotonou, Benin",
         "home.role": "Mathematical Engineering & AI Research",
         "home.bio.1":
-            "<strong>Hello, I'm Léonel!</strong> I am a <strong>Mathematical Engineer</strong> and an <strong>aspiring AI researcher</strong>, driven by the mission of bridging the gap between rigorous mathematical research and practical AI deployment.",
+            "I hold a degree in mathematical engineering and modeling, with a background in statistics and stochastic modeling. I am particularly interested in the foundations of machine learning and the questions at the intersection of mathematics and artificial intelligence.",
         "home.bio.2":
-            "With a background in <strong>stochastic modeling</strong> and <strong>statistics</strong>, I specialize in transforming complex theoretical ideas into robust AI prototypes. I am particularly passionate about <strong>Machine Learning</strong>, <strong>Large Language Models (LLMs)</strong>, and <strong>Computer Vision</strong>, where I focus on improving both the performance and the theoretical foundations of modern models.",
+            "My work and projects have led me to explore learning models for tabular data, with a particular focus on their interpretability. I enjoy studying methods in depth, understanding their mechanisms, implementing them, and experimenting to better grasp their capabilities and limits.",
         "home.bio.3":
-            "My goal is to take mathematical insights and turn them into experimental solutions that solve real-world problems. I thrive at the intersection of abstract analysis and high-performance engineering, always looking for new ways to make AI more robust and understandable.",
+            "More broadly, I am interested in representation learning, <em>world models</em>, and the links between learning, reasoning, and cognition. I aim to explore these questions further through research-oriented graduate studies, with the ambition of contributing to fundamental advances in artificial intelligence.",
         "home.writing": "Writing & Reading Notes",
         "home.series": "Series",
         "home.chapters": "chapters",
@@ -65,6 +64,13 @@ export const ui = {
         "projects.heading": "Projects",
         "projects.subtitle":
             "A selection of my work in applied mathematics and artificial intelligence.",
+
+        "fun.title": "Fun - Léonel VODOUNOU",
+        "fun.description":
+            "Snapshots from Deep Learning Indaba 2026 in Nigeria and my 2025 thesis defense.",
+        "fun.heading": "fun",
+        "fun.subtitle": "snapshots from Deep Learning Indaba in Nigeria and my 2025 defense",
+        "fun.empty": "Photos and snapshots coming soon.",
 
         "blog.title": "Blog - Léonel VODOUNOU",
         "blog.description":
@@ -129,13 +135,12 @@ export const ui = {
         "nav.resume": "Parcours",
         "nav.projects": "Projets",
         "nav.blog": "Blog",
+        "nav.fun": "Fun",
         "nav.menu": "Menu",
         "nav.theme": "Changer de thème",
         "nav.language": "Langue",
 
         "hero.kicker": "Ingénieur mathématicien · Futur chercheur en IA",
-        "hero.tagline":
-            "Statistiques, modélisation stochastique et machine learning : des mathématiques sur le papier aux modèles qui tournent. En ce moment, je reconstruis un LLM de zéro et je documente chaque étape.",
         "hero.cv": "Télécharger mon CV",
         "hero.notes": "Lire mes notes",
 
@@ -143,11 +148,11 @@ export const ui = {
         "home.location": "Cotonou, Bénin",
         "home.role": "Génie mathématique & recherche en IA",
         "home.bio.1":
-            "<strong>Bonjour, je suis Léonel !</strong> Je suis <strong>ingénieur en génie mathématique</strong> et <strong>futur chercheur en IA</strong>, avec une ambition : rapprocher la recherche mathématique rigoureuse du déploiement concret de l'IA.",
+            "Je suis diplômé en ingénierie mathématique et modélisation, avec une formation en statistiques et modélisation stochastique. Je m'intéresse particulièrement aux fondements de l'apprentissage automatique et aux questions qui se trouvent à la rencontre des mathématiques et de l'intelligence artificielle.",
         "home.bio.2":
-            "Formé à la <strong>modélisation stochastique</strong> et aux <strong>statistiques</strong>, je transforme des idées théoriques complexes en prototypes d'IA robustes. Je m'intéresse particulièrement au <strong>machine learning</strong>, aux <strong>grands modèles de langage (LLM)</strong> et à la <strong>vision par ordinateur</strong>, en cherchant à améliorer à la fois les performances et les fondements théoriques des modèles modernes.",
+            "Mes travaux et projets m'ont notamment amené à explorer les modèles d'apprentissage pour les données tabulaires, avec un intérêt particulier pour leur interprétabilité. J'aime étudier les méthodes en profondeur, comprendre leurs mécanismes, les implémenter et expérimenter pour mieux cerner leurs capacités et leurs limites.",
         "home.bio.3":
-            "Mon objectif : partir d'intuitions mathématiques pour construire des solutions expérimentales qui répondent à des problèmes réels. Je me sens à ma place à la frontière entre l'analyse abstraite et l'ingénierie, toujours à la recherche de moyens de rendre l'IA plus robuste et plus compréhensible.",
+            "Plus largement, je m'intéresse à l'apprentissage des représentations, aux modèles du monde (<em>world models</em>) et aux liens entre apprentissage, raisonnement et cognition. Je souhaite approfondir ces questions dans le cadre d'études supérieures orientées recherche, avec l'ambition de contribuer aux avancées fondamentales en intelligence artificielle.",
         "home.writing": "Articles & notes de lecture",
         "home.series": "Série",
         "home.chapters": "chapitres",
@@ -175,6 +180,13 @@ export const ui = {
         "projects.heading": "Projets",
         "projects.subtitle":
             "Une sélection de mes travaux en mathématiques appliquées et en intelligence artificielle.",
+
+        "fun.title": "Fun - Léonel VODOUNOU",
+        "fun.description":
+            "Souvenirs du Deep Learning Indaba 2026 au Nigeria et de ma soutenance en 2025.",
+        "fun.heading": "fun",
+        "fun.subtitle": "souvenirs du Deep Learning Indaba au Nigeria et de ma soutenance en 2025",
+        "fun.empty": "Photos et souvenirs à venir prochainement.",
 
         "blog.title": "Blog - Léonel VODOUNOU",
         "blog.description":

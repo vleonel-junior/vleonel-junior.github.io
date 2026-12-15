@@ -1,0 +1,57 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { funPhotos } from "../data/fun";
+import { tr, useTranslations, withBase, type Lang } from "../i18n/utils";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+
+const leftPhotos = funPhotos.filter((p) => p.column === "left");
+const rightPhotos = funPhotos.filter((p) => p.column === "right");
+---
+
+<Layout title={t("fun.title")} description={t("fun.description")} lang={lang}>
+  <div class="mx-auto w-full max-w-[930px] px-4 pb-16 pt-12 sm:px-6 sm:pt-16">
+    <header class="mb-8">
+      <h1 class="text-[2.15rem] sm:text-[2.5rem] font-normal leading-[1.2] tracking-tight text-fg">
+        {t("fun.heading")}
+      </h1>
+      <p class="mt-2 text-sm font-light text-fg-subtle">{t("fun.subtitle")}</p>
+    </header>
+
+    {
+      funPhotos.length > 0 ? (
+        <div class="grid gap-4 sm:grid-cols-2 sm:items-start">
+          {[leftPhotos, rightPhotos].map((col) => (
+            <div class="flex flex-col gap-4">
+              {col.map((photo) => (
+                <figure class="group">
+                  <img
+                    src={withBase(photo.src)}
+                    alt={tr(photo.alt, lang)}
+                    title={photo.caption ? tr(photo.caption, lang) : undefined}
+                    loading="lazy"
+                    class="w-full rounded-md border border-border shadow-sm"
+                  />
+                  {photo.caption && (
+                    <figcaption class="mt-2 text-xs font-light text-fg-subtle">
+                      {tr(photo.caption, lang)}
+                    </figcaption>
+                  )}
+                </figure>
+              ))}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div class="card p-8 text-center">
+          <p class="text-base font-light text-fg-muted">{t("fun.empty")}</p>
+        </div>
+      )
+    }
+  </div>
+</Layout>

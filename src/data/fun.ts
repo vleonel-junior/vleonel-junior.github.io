@@ -5,8 +5,10 @@ export interface FunPhotoItem {
   src: string;
   alt: Text;
   caption?: Text;
-  /** Column placement on desktop to balance portrait heights */
-  column: "left" | "right";
+  /** Layout width in the 3-column desktop grid */
+  span?: 1 | 2;
+  /** CSS object-position class for balanced framing */
+  objectPosition?: string;
 }
 
 export const funPhotos: FunPhotoItem[] = [
@@ -20,19 +22,34 @@ export const funPhotos: FunPhotoItem[] = [
       en: "Deep Learning Indaba 2026 · Lagos, Nigeria",
       fr: "Deep Learning Indaba 2026 · Lagos, Nigeria",
     },
-    column: "left",
+    span: 1,
+    objectPosition: "object-top",
   },
   {
     src: "/images/fun/dli-nigeria-2026-2.jpg",
     alt: {
-      en: "Poster session at Deep Learning Indaba 2026 in Nigeria",
-      fr: "Session poster au Deep Learning Indaba 2026 au Nigeria",
+      en: "Poster session (GP-145) at Deep Learning Indaba 2026 in Nigeria",
+      fr: "Session poster (GP-145) au Deep Learning Indaba 2026 au Nigeria",
     },
     caption: {
       en: "Poster session · Deep Learning Indaba 2026, Nigeria",
       fr: "Session poster · Deep Learning Indaba 2026, Nigeria",
     },
-    column: "left",
+    span: 1,
+    objectPosition: "object-top",
+  },
+  {
+    src: "/images/fun/dli-nigeria-2026-poster-gp63.jpg",
+    alt: {
+      en: "Poster session (GP-63) at Deep Learning Indaba 2026 in Nigeria",
+      fr: "Session poster (GP-63) au Deep Learning Indaba 2026 au Nigeria",
+    },
+    caption: {
+      en: "Poster session · Deep Learning Indaba 2026, Nigeria",
+      fr: "Session poster · Deep Learning Indaba 2026, Nigeria",
+    },
+    span: 1,
+    objectPosition: "object-top",
   },
   {
     src: "/images/fun/soutenance-2025.jpg",
@@ -44,18 +61,20 @@ export const funPhotos: FunPhotoItem[] = [
       en: "Engineering thesis defense · 2025",
       fr: "Soutenance de diplôme d'ingénieur · 2025",
     },
-    column: "right",
+    span: 1,
+    objectPosition: "object-top",
   },
   {
-    src: "/images/fun/dli-nigeria-2026-3.jpg",
+    src: "/images/fun/dli-nigeria-2026-discussion.jpg",
     alt: {
-      en: "With a fellow participant at Deep Learning Indaba 2026 in Nigeria",
-      fr: "Avec un participant au Deep Learning Indaba 2026 au Nigeria",
+      en: "Group discussion at Deep Learning Indaba 2026 in Nigeria",
+      fr: "Échanges en groupe au Deep Learning Indaba 2026 au Nigeria",
     },
     caption: {
-      en: "Deep Learning Indaba 2026 · Lagos, Nigeria",
-      fr: "Deep Learning Indaba 2026 · Lagos, Nigeria",
+      en: "Group discussions · Deep Learning Indaba 2026, Nigeria",
+      fr: "Échanges en groupe · Deep Learning Indaba 2026, Nigeria",
     },
-    column: "right",
+    span: 2,
+    objectPosition: "object-[center_35%]",
   },
 ];

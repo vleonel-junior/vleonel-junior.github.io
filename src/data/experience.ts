@@ -24,10 +24,11 @@ export const experienceData: ExperienceItem[] = [
     startDate: { en: "Dec 2026", fr: "déc. 2026" },
     endDate: { en: "Present", fr: "En cours" },
     description: {
-      en: "Selected as a fellow at the Benin AI Innovation Lab to build and publish open-source AI solutions for real-world challenges submitted by public and private organizations in Benin. Contributing across multiple applied problem tracks—including the Boussole project (fine-grained poverty mapping from household surveys, satellite imagery, and open geospatial data, alongside a searchable impact-evaluation base and an AI decision-support agent)—through research synthesis, prototyping, code reviews, and weekly demos.",
-      fr: "Sélectionné comme fellow au sein du Benin AI Innovation Lab pour concevoir et publier en open source des solutions d'IA répondant à des problématiques réelles soumises par des organisations publiques et privées au Bénin. Contribution à plusieurs chantiers appliqués — dont le projet Boussole (cartographie fine de l'extrême pauvreté à partir d'enquêtes ménages, d'images satellites et de données géospatiales ouvertes, base interrogeable d'évaluations d'impact et agent d'IA d'aide à la décision) — avec veille scientifique, prototypage, revues de code et démonstrations hebdomadaires.",
+      en: "Selected as a fellow at the Benin AI Innovation Lab to design, prototype, and publish open-source AI solutions addressing real-world challenges submitted by public and private organizations in Benin. Contributing through applied research synthesis, model development, code reviews, and weekly demos.",
+      fr: "Sélectionné comme fellow au sein du Benin AI Innovation Lab pour concevoir, prototyper et publier en open source des solutions d'intelligence artificielle répondant à des problématiques concrètes soumises par des organisations publiques et privées au Bénin. Travail en équipe mêlant veille scientifique, développement, revues de code et démonstrations hebdomadaires.",
     },
-    technologies: ["Python", "Machine Learning", "AI Agents", "Geospatial Data", "Open Source"],
+    technologies: ["Python", "Machine Learning", "Data Analysis", "Open Source"],
+    logo: "/images/experience/seme-city.png",
     url: "https://www.semecity.bj",
   },
   {

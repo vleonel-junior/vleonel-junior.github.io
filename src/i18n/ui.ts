@@ -32,7 +32,7 @@ export const ui = {
         "home.location": "Cotonou, Benin",
         "home.role": "Mathematical Engineering & AI Research",
         "home.bio.1":
-            "I hold a degree in mathematical engineering and modeling, with a background in statistics and stochastic modeling. I am particularly interested in the foundations of machine learning and the questions at the intersection of mathematics and artificial intelligence.",
+            "Hello, I'm Léonel! I hold a degree in mathematical engineering and modeling, with a background in statistics and stochastic modeling. I am particularly interested in the foundations of machine learning and the questions at the intersection of mathematics and artificial intelligence.",
         "home.bio.2":
             "My work and projects have led me to explore learning models for tabular data, with a particular focus on their interpretability. I enjoy studying methods in depth, understanding their mechanisms, implementing them, and experimenting to better grasp their capabilities and limits.",
         "home.bio.3":
@@ -67,9 +67,9 @@ export const ui = {
 
         "fun.title": "Fun - Léonel VODOUNOU",
         "fun.description":
-            "Snapshots from Deep Learning Indaba 2026 in Nigeria and my 2025 thesis defense.",
+            "Moments, conferences, and life outside research.",
         "fun.heading": "fun",
-        "fun.subtitle": "snapshots from Deep Learning Indaba in Nigeria and my 2025 defense",
+        "fun.subtitle": "moments, conferences, and life outside the screen",
         "fun.empty": "Photos and snapshots coming soon.",
 
         "blog.title": "Blog - Léonel VODOUNOU",
@@ -148,7 +148,7 @@ export const ui = {
         "home.location": "Cotonou, Bénin",
         "home.role": "Génie mathématique & recherche en IA",
         "home.bio.1":
-            "Je suis diplômé en ingénierie mathématique et modélisation, avec une formation en statistiques et modélisation stochastique. Je m'intéresse particulièrement aux fondements de l'apprentissage automatique et aux questions qui se trouvent à la rencontre des mathématiques et de l'intelligence artificielle.",
+            "Bonjour, je suis Léonel ! Je suis diplômé en ingénierie mathématique et modélisation, avec une formation en statistiques et modélisation stochastique. Je m'intéresse particulièrement aux fondements de l'apprentissage automatique et aux questions qui se trouvent à la rencontre des mathématiques et de l'intelligence artificielle.",
         "home.bio.2":
             "Mes travaux et projets m'ont notamment amené à explorer les modèles d'apprentissage pour les données tabulaires, avec un intérêt particulier pour leur interprétabilité. J'aime étudier les méthodes en profondeur, comprendre leurs mécanismes, les implémenter et expérimenter pour mieux cerner leurs capacités et leurs limites.",
         "home.bio.3":
@@ -183,9 +183,9 @@ export const ui = {
 
         "fun.title": "Fun - Léonel VODOUNOU",
         "fun.description":
-            "Souvenirs du Deep Learning Indaba 2026 au Nigeria et de ma soutenance en 2025.",
+            "Moments, conférences et instants en dehors de la recherche.",
         "fun.heading": "fun",
-        "fun.subtitle": "souvenirs du Deep Learning Indaba au Nigeria et de ma soutenance en 2025",
+        "fun.subtitle": "moments, rencontres et instants hors écran",
         "fun.empty": "Photos et souvenirs à venir prochainement.",
 
         "blog.title": "Blog - Léonel VODOUNOU",

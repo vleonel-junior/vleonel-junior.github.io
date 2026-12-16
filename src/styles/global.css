@@ -76,7 +76,6 @@
     html {
         @apply scroll-smooth;
         font-size: 17px;
-        font-feature-settings: "cv11", "ss01";
         -webkit-text-size-adjust: 100%;
     }
     @media (min-width: 640px) {
@@ -86,7 +85,7 @@
     }
 
     body {
-        @apply bg-bg text-fg antialiased font-sans;
+        @apply bg-bg text-fg font-sans font-light;
     }
 
     h1,
@@ -95,7 +94,7 @@
     h4,
     h5,
     h6 {
-        @apply font-sans font-semibold tracking-tight text-fg;
+        @apply font-sans font-normal text-fg;
         text-wrap: balance;
     }
 
@@ -162,8 +161,8 @@
 .article-title {
     font-size: 2.25rem;
     line-height: 1.2;
-    font-weight: 700;
-    letter-spacing: -0.01em;
+    font-weight: 500;
+    letter-spacing: normal;
     color: var(--reading);
 }
 .article-subtitle {
@@ -216,7 +215,7 @@
 }
 
 .article :where(h2, h3, h4, h5) {
-    font-weight: 700;
+    font-weight: 500;
     color: var(--reading);
     letter-spacing: normal;
     scroll-margin-top: 5rem;
@@ -251,7 +250,7 @@
 }
 
 .article :where(strong) {
-    font-weight: 700;
+    font-weight: 600;
     color: inherit;
 }
 

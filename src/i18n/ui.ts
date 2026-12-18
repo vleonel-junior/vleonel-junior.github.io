@@ -32,7 +32,7 @@ export const ui = {
         "home.location": "Cotonou, Benin",
         "home.role": "Mathematical Engineering & AI Research",
         "home.bio.1":
-            "Hello, I'm Léonel! I hold a degree in mathematical engineering and modeling, with a background in statistics and stochastic modeling. I am particularly interested in the foundations of machine learning and the questions at the intersection of mathematics and artificial intelligence.",
+            "Hello, I'm Léonel! 🧙‍♂️ I hold a degree in mathematical engineering and modeling, with a background in statistics and stochastic modeling. I am particularly interested in the foundations of machine learning and the questions at the intersection of mathematics and artificial intelligence.",
         "home.bio.2":
             "My work and projects have led me to explore learning models for tabular data, with a particular focus on their interpretability. I enjoy studying methods in depth, understanding their mechanisms, implementing them, and experimenting to better grasp their capabilities and limits.",
         "home.bio.3":
@@ -148,7 +148,7 @@ export const ui = {
         "home.location": "Cotonou, Bénin",
         "home.role": "Génie mathématique & recherche en IA",
         "home.bio.1":
-            "Bonjour, je suis Léonel ! Je suis diplômé en ingénierie mathématique et modélisation, avec une formation en statistiques et modélisation stochastique. Je m'intéresse particulièrement aux fondements de l'apprentissage automatique et aux questions qui se trouvent à la rencontre des mathématiques et de l'intelligence artificielle.",
+            "Bonjour, je suis Léonel ! 🧙‍♂️ Je suis diplômé en ingénierie mathématique et modélisation, avec une formation en statistiques et modélisation stochastique. Je m'intéresse particulièrement aux fondements de l'apprentissage automatique et aux questions qui se trouvent à la rencontre des mathématiques et de l'intelligence artificielle.",
         "home.bio.2":
             "Mes travaux et projets m'ont notamment amené à explorer les modèles d'apprentissage pour les données tabulaires, avec un intérêt particulier pour leur interprétabilité. J'aime étudier les méthodes en profondeur, comprendre leurs mécanismes, les implémenter et expérimenter pour mieux cerner leurs capacités et leurs limites.",
         "home.bio.3":

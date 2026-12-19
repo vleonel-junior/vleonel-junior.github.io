@@ -6,7 +6,7 @@
 
 /*
  * Design tokens.
- * A neutral base with a single accent (the site's green). Components use the
+ * A neutral base with a single accent, as on guillaumelajoie.com (blue in light mode, mauve in dark mode). Components use the
  * semantic names below (bg-bg, text-fg-muted, border-border, text-accent...)
  * so light and dark mode are handled here, in one place.
  */
@@ -47,9 +47,9 @@
     --fg-muted: #45454c;
     --fg-subtle: #71717a;
     --border: #e4e4e7;
-    --accent: #047857;
-    --accent-strong: #065f46;
-    --accent-soft: #ecfdf5;
+    --accent: #0057ac;
+    --accent-strong: #073763;
+    --accent-soft: #e6eef7;
     --reading: #2d2e30;
     --caption: #71717a;
     color-scheme: light;
@@ -64,11 +64,35 @@
     --fg-muted: #d4d4d8;
     --fg-subtle: #909096;
     --border: #3a3a3e;
-    --accent: #34d399;
-    --accent-strong: #6ee7b7;
-    --accent-soft: rgba(52, 211, 153, 0.1);
+    --accent: #ba82d1;
+    --accent-strong: #d3aee3;
+    --accent-soft: rgba(186, 130, 209, 0.1);
     --reading: #eaeaea;
     --caption: #909096;
+    color-scheme: dark;
+}
+
+/*
+ * Light mode: navy navigation bar with white text, as on guillaumelajoie.com.
+ * The header re-maps the tokens so its existing classes keep working.
+ */
+html:not(.dark) .site-header {
+    --bg: #073763;
+    --fg: #ffffff;
+    --fg-muted: rgba(255, 255, 255, 0.85);
+    --fg-subtle: rgba(255, 255, 255, 0.7);
+    --muted: rgba(255, 255, 255, 0.14);
+    --border: rgba(255, 255, 255, 0.18);
+    --accent: #ffffff;
+    /* Tailwind resolves its --color-* tokens on :root, so re-point them here */
+    --color-bg: var(--bg);
+    --color-fg: var(--fg);
+    --color-fg-muted: var(--fg-muted);
+    --color-fg-subtle: var(--fg-subtle);
+    --color-muted: var(--muted);
+    --color-border: var(--border);
+    --color-accent: var(--accent);
+    background-color: var(--bg);
     color-scheme: dark;
 }
 
@@ -115,7 +139,7 @@
         color: var(--fg);
     }
     .dark ::selection {
-        background: rgba(52, 211, 153, 0.25);
+        background: rgba(186, 130, 209, 0.25);
     }
 }
 
@@ -146,7 +170,7 @@
     }
 
     .btn-primary {
-        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-fg px-4 py-2 text-sm font-medium text-bg transition-opacity hover:opacity-90;
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#073763] px-4 py-2 text-sm font-medium text-white dark:bg-[#662e7d] transition-opacity hover:opacity-90;
     }
 
     .btn-secondary {
@@ -402,15 +426,15 @@ html.lightbox-open {
 
 /* Generated and interactive figures (charts drawn in SVG) */
 :root {
-    --fig-data: #047857;
-    --fig-mean: #047857;
-    --fig-median: #2563eb;
+    --fig-data: #0057ac;
+    --fig-mean: #0057ac;
+    --fig-median: #7c3aed;
     --fig-mode: #c2410c;
     --fig-ref: #71717a;
 }
 .dark {
-    --fig-data: #34d399;
-    --fig-mean: #34d399;
+    --fig-data: #ba82d1;
+    --fig-mean: #ba82d1;
     --fig-median: #60a5fa;
     --fig-mode: #fb923c;
     --fig-ref: #a1a1aa;
